@@ -8,6 +8,7 @@
 ## Engineering docs
 - [Repository architecture](docs/architecture.md)
 - [Secrets & environment variables](docs/secrets.md)
+- [Document Filing and the Mac agent](docs/document-filing.md)
 
 ## Gmail sync (local development)
 1. Copy `.env.example` into `.env` and fill in the required values, plus Supabase auth settings for the frontend.

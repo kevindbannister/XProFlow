@@ -21,6 +21,8 @@ async function startServer() {
   const { registerBillingRoutes } = require('./routes/billing');
   const { registerFirmRoutes } = require('./routes/firm');
   const { registerProfessionalContextRoutes } = require('./routes/professionalContext');
+  const { registerFilingRoutes } = require('./routes/filing');
+  const { registerFilingAgentRoutes } = require('./routes/filingAgent');
   const searchRoutes = require('./routes/search');
   const { requireInternalApiAuth } = require('./middleware/internalApiAuth');
   const { encrypt, decrypt } = require('./encryption');
@@ -132,6 +134,8 @@ async function startServer() {
   app.use('/api/email', emailRoutes);
   registerInboxRoutes(app, supabase);
   registerProfessionalContextRoutes(app, supabase);
+  registerFilingRoutes(app, supabase);
+  registerFilingAgentRoutes(app, supabase);
   app.use('/api/search', searchRoutes);
 
   app.get('/api/internal-auth-check', requireInternalApiAuth, (req, res) => {

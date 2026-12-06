@@ -19,3 +19,6 @@ n8n is expected to run as a separate service (outside this repo) and communicate
 
 ## Secrets
 See `docs/secrets.md` for the single source of truth and AWS Secrets Manager contract.
+
+## Document Filing agent
+`filing-agent/` is a separate Node package that runs on the user's Mac. It polls the API outbound (`/api/filing/agent/*`), keeps scans, OCR text and local paths on the Mac, and uses local Ollama only. See `docs/document-filing.md`.

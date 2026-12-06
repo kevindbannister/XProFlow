@@ -23,6 +23,7 @@ import SchedulingPage from './pages/control-center/SchedulingPage';
 import IntegrationsPage from './pages/control-center/IntegrationsPage';
 import ProfessionalContextPage from './pages/control-center/ProfessionalContextPage';
 import AccountPage from './pages/control-center/AccountPage';
+import DocumentFilingPage from './pages/control-center/DocumentFilingPage';
 
 const AppBootGate = ({ children }: { children: ReactNode }) => {
   const { isBootstrapping } = useAuth();
@@ -59,6 +60,7 @@ const App = () => {
           <Route path="writing-style" element={<RequireProductAccess><WritingStylePage /></RequireProductAccess>} />
           <Route path="signature" element={<RequireProductAccess><SignaturePage /></RequireProductAccess>} />
           <Route path="scheduling" element={<RequireProductAccess><SchedulingPage /></RequireProductAccess>} />
+          <Route path="document-filing" element={<RequireProductAccess><DocumentFilingPage /></RequireProductAccess>} />
           <Route path="integrations" element={<RequireProductAccess><IntegrationsPage /></RequireProductAccess>} />
           <Route path="professional-context" element={<RequireProductAccess><ProfessionalContextPage /></RequireProductAccess>} />
           <Route path="account" element={<RequireProductAccess><AccountPage /></RequireProductAccess>} />
